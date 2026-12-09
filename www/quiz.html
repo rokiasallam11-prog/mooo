@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبارات | Ishara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#174c70">
+</head>
+<body>
+
+    <header>
+        <h1>Ishara | إشارة</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="letters.html">تعلم الحروف</a>
+            <a href="words.html">الكلمات والجمل</a>
+            <a href="quiz.html">الاختبارات</a>
+        </nav>
+    </header>
+
+    <section class="quiz-hero">
+        <h2>اختبر معلوماتك</h2>
+        <p>راجع ما تعلمته عن التواصل ولغة الإشارة.</p>
+    </section>
+
+    <main class="quiz-section">
+        <h2>اختبار قصير</h2>
+        <p>اختر الإجابة الصحيحة ثم اضغط على تأكيد الإجابة.</p>
+
+        <div class="quiz-card">
+            <h3 id="question">السؤال هيظهر هنا</h3>
+
+            <div id="options"></div>
+
+            <button id="check-answer" type="button">تأكيد الإجابة</button>
+
+            <p id="feedback"></p>
+
+            <button id="next-question" type="button" hidden>
+                السؤال التالي
+            </button>
+
+            <p id="score"></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لموقع Ishara</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js");
+    });
+}
+</script>
+</body>
+</html>
